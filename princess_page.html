@@ -1,0 +1,200 @@
+<!-- Updated HTML with improved style, more memories text, bigger paragraphs, and flower shower effect -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Princess Day • For <span class="highlight">Aditi</span></title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body{
+    margin:0;
+    font-family:Poppins, sans-serif;
+    color:#fff;
+    background:url('https://t4.ftcdn.net/jpg/06/37/07/69/360_F_637076907_LPSsoVVsapKVQi4ZAUHeIgBUKwxImB5s.jpg') center/cover fixed no-repeat;
+  }
+  .overlay{
+    background:rgba(0,0,0,0.55);
+    min-height:100vh;
+    width:100%;
+  }
+  header{
+    position:fixed;
+    top:0;left:0;width:100%;
+    padding:14px 26px;
+    display:flex;justify-content:space-between;align-items:center;
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,0.45);
+    z-index:50;
+  }
+  nav a{
+    color:#ddd;
+    margin:0 12px;
+    text-decoration:none;
+    font-weight:500;
+  }
+  nav a.active{color:#ff83c7;}
+  section{padding:120px 24px 70px;max-width:980px;margin:auto;}
+  h2{font-family:Playfair Display;font-size:38px;margin-bottom:8px;color:#ffb3dd;}
+  p{font-size:16px;line-height:1.7;color:#f2f2f2;}
+  .btn{padding:12px 20px;background:#ff66c4;border:0;border-radius:12px;font-weight:600;color:white;cursor:pointer;margin-top:12px;}
+
+  /* Memories grid */
+  .mem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px;}
+  .mem-item{
+    background:rgba(255,255,255,0.08);
+    padding:16px;border-radius:14px;backdrop-filter:blur(5px);
+  }
+  /* Flower shower */
+  #flower-container{
+    position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;overflow:hidden;
+  }
+  .flower{
+    position:absolute;font-size:28px;animation:fall 4s linear infinite;
+  }
+  @keyframes fall{
+    0%{transform:translateY(-10vh) rotate(0deg);opacity:1;}
+    100%{transform:translateY(110vh) rotate(360deg);opacity:0;}
+  }
+.highlight{color:#ff78d7;text-shadow:0 0 12px rgba(255,120,215,0.9),0 0 22px rgba(255,120,215,0.6);font-weight:700;}
+.mem-card:hover{box-shadow:0 0 40px rgba(255,130,200,0.55),0 0 70px rgba(255,130,200,0.35);border-color:rgba(255,200,230,0.6);} </style>
+</head>
+<body>
+<div class="overlay">
+  <header>
+    <div style="font-size:20px;font-weight:700;color:#ffb3dd;">Princess&nbsp;Day</div>
+    <nav>
+      <a href="#about" class="active">About</a>
+      <a href="#memories">Memories</a>
+      <a href="#letter">Love Letter</a>
+      <a href="#surprise">Surprises</a>
+      <a href="#card">Card</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>For My Princess <span class="highlight">Aditi</span></h2>
+    <p style="font-size:18px;">
+      <span class="highlight">Aditi</span>, tumhare liye yeh pura page ek choti si duniya jaisa hai… jahan har word, har line sirf tumhare liye likhi gayi hai. 
+      Tumhari hasi, tumhari nakhre, tumhara soft sa bolna… sab kuch itna pyara lagta hai ki mann karta hai har din ko ‘Princess Day’ bana du.
+    </p>
+    <button class="btn" onclick="startShower()">Start Flower Shower 🌸</button>
+    <button class="btn" onclick="stopShower()" style="background:#888;margin-left:6px;">Stop</button>
+  </section>
+
+  <section id="memories" class="w-full max-w-5xl mx-auto mt-20 px-6 py-12">
+  <h2 class="text-6xl font-extrabold text-pink-200 text-center drop-shadow-[0_0_20px_rgba(255,120,200,0.9)] mb-10 tracking-wide">
+    Memories
+  </h2>
+
+  <div class="mem-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;">
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Meri <span class="highlight">princess</span> ke moles… lagta hai jaise khuda ne extra pyaar se banaya ho tumhe."
+      </p>
+    </div>
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Tumhari pretty eyes… unhe dekhkar lagta hai duniya thodi aur soft ho gayi ho."
+      </p>
+    </div>
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Tumhare soft hairs… tumhe ekdum dreamy aur delicate bana dete hain meri jaan."
+      </p>
+    </div>
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Tumhare red cheeks… bas unhe dekhkar hi smile fix ho jati hai mere face pe."
+      </p>
+    </div>
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Tum jab ‘whatever bol deti ho’ — tab bhi cutest <span class="highlight">princess</span> hi lagti ho meri."
+      </p>
+    </div>
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Tumhare saath random baatein bhi itni special lagti hain ki waqt ruk sa jata hai."
+      </p>
+    </div>
+
+    <div class="mem-card" style="background:rgba(255,255,255,0.07);border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 0 25px rgba(255,120,200,0.25);border:1px solid rgba(255,180,220,0.25);">
+      <p style="color:#ffe6f7;font-size:20px;line-height:1.7;font-weight:400;">
+        "Aur sabse badi baat… mujhe abhi bhi yakeen nahi hota ki you are my <span class="highlight">princess</span>."
+      </p>
+    </div>
+
+  </div>
+</section>
+
+  <section id="letter">
+    <h2>Love Letter</h2>
+    <p style="font-size:18px;">
+      <span class="highlight">Aditi</span>,
+      <br><br>
+      Tum meri zindagi ka woh hissa ho jo bina bataye bhi sab kuch theek kar deta hai. Tumhari ek line, ek photo, ek voice note… itna effect karta hai ki lagta hai dil kisi ne softly hold kar liya ho. Tumhari innocence, tumhari baatein, tumhara cute gussa — sab kuch itna real aur itna precious lagta hai ki main har roz thankful hota hoon ki tum meri life mein ho.
+      <br><br>
+      Meri <span class="highlight">princess</span>, shayad tum nahi janti, par tumhari presence hi meri life ka sabse soothing part hai. Tum jitna sochti ho na… usse zyada tum deserve karti ho. Aur jitna tum maangti ho… usse zyada pyaar main tumhe de sakta hoon.
+      <br><br>
+      Tum meri <span class="highlight">princess</span> ho. Aur aaj ka din sirf tumhare naam.
+    </p>
+  </section>
+
+  <section id="surprise">
+    <h2>Surprise</h2>
+    <p style="font-size:17px;line-height:1.8;">
+      Kya soch rhi ho pagli? Princess ho tum… aur sabse badi surprise bhi tum hi ho. 
+      <br><br>
+      Shayari for you:
+      <br>
+      "Khwaabon mein bhi tum, har baat mein bhi tum,<br>
+      Dil ki har dhadkan ka reason sirf tum.<br>
+      Surprise kya doon tumhe, jab sabse badi surprise tum khud ho,<br>
+      Meri jaan, meri <span class="highlight">princess</span> — mere har din ki khushi tum ho."
+    </p>
+  </section>
+
+  <section id="card">
+    <h2>Cuteness</h2>
+    <p>Is cuteness ko tum save bhi kar sakti ho… ya bas dekh ke blush kar sakti ho 💗.</p>
+    <div style="background:rgba(255,255,255,0.09);padding:20px;border-radius:14px;backdrop-filter:blur(6px);font-size:18px;">
+      <h3 style="margin-top:0;color:#ffb3dd;font-family:Playfair Display;font-size:28px;">To <span class="highlight">Aditi</span> — My Princess 👑</h3>
+      <p>“Aaj ka din tumhare naam. Tum jitni pyari ho, utna hi yeh din special hai.”</p>
+      <button class="btn" onclick="window.print()">Print</button>
+    </div>
+  </section>
+
+</div>
+
+<div id="flower-container"></div>
+
+<script>
+  // Flower Shower
+  let showerInterval;
+  function createFlower(){
+    const flower = document.createElement('div');
+    flower.className = 'flower';
+    flower.innerHTML = '🌸';
+    flower.style.left = Math.random()*100 + 'vw';
+    flower.style.animationDuration = (3 + Math.random()*3) + 's';
+    document.getElementById('flower-container').appendChild(flower);
+    setTimeout(()=>flower.remove(),6000);
+  }
+  function startShower(){
+    stopShower();
+    showerInterval = setInterval(createFlower,180);
+  }
+  function stopShower(){
+    clearInterval(showerInterval);
+  }
+</script>
+
+</body>
+</html>
